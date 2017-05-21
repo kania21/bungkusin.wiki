@@ -1,0 +1,1 @@
+[LINK SKPL BUNGKUSIN v2.0](https://www.slideshare.net/KaniaAmalia/skpl-bungkusin-v20)
