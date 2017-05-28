@@ -1,1 +1,1 @@
-[Gambar Use Case v2.0](https://scontent-sin6-1.xx.fbcdn.net/v/t1.0-9/18582545_10210926944441958_3979549480400561100_n.jpg?oh=2646727199309b196b184f2203166168&oe=59BB1C4B)
+[Gambar Use Case v2.0](https://www.facebook.com/photo.php?fbid=10210984622403871&l=def809973a)
